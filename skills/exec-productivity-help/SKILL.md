@@ -14,6 +14,9 @@ task with its schedule and what its prompt produces, and the skills and plugins 
 `connections/in_place` with `checked` today. A cloud run cannot list tasks; this is how the review learns what
 is already in place.
 
+**Where the context lives.** `connections/current.context.store` is `files`: read `../aureol-context/references/files-store.md` before going on, it says
+what is read and written instead. Absent, which is the usual case: this file as it stands.
+
 ## Where the answer is
 
 | The exec says | Read | Then |

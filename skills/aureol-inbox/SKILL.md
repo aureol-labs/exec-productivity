@@ -101,6 +101,9 @@ published, nothing more.
 
 **Release steps.** Before anything else, read `../aureol-context/references/releases.md` and apply what it says for the `inbox` task.
 
+**Where the context lives.** `connections/current.context.store` is `files`: read `../aureol-context/references/files-store.md` before going on, it says
+what is read and written instead. Absent, which is the usual case: this file as it stands.
+
 `connections/current`, `connections/preferences` (tiers), `rules`, `topics`, `people`, the last inbox run.
 For mail, the probe also checks each mailbox's main inbox (the store, `mail_scope`): both forms counted over the
 window, `connections/current.roles.mail.main` rewritten, every run.
