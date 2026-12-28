@@ -61,6 +61,9 @@ ones that bite are below.
 
 ## 0. Read the store, then probe
 
+**Where the context lives.** `connections/current.context.store` is `files`: read `../aureol-context/references/files-store.md` before going on, it says
+what is read and written instead. Absent, which is the usual case: this file as it stands.
+
 `connections/current`, `connections/preferences`, `priorities`, `topics`, `people`, `entities`, kept
 `decisions`, `context/summary`. Probe calendar, mail, chat and meetings with one real call each. A failed role
 is a missing section and one line in `data.notices`, saying what could not be read, never how it was checked:

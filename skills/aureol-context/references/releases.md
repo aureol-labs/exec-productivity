@@ -17,6 +17,11 @@ filled from the store: `{{LANGUAGE}}`, `{{FIRST_NAME}}` and `{{TIMEZONE}}` from 
 `{{CONTEXT_URL}}` from `connections/current.pages.context`, `{{RUN_TIME}}` from the habit's times in
 `connections/preferences`.
 
+## 0.18.0
+
+- Super Context can live as files behind the exec's own connector, for an exec whose `connections/current` holds
+  a `context` block (`files-store.md`). Nobody else sees a change, and no habit has a step to run.
+
 ## 0.17.6
 
 - `inbox`: the page's `live` block carries `me`: `{first_name, booking}` from `connections/preferences`

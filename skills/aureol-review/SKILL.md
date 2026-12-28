@@ -88,6 +88,9 @@ proposed, found or declined), so the same pattern never comes back day after day
 
 **Release steps.** Before anything else, read `../aureol-context/references/releases.md` and apply what it says for the `review` task.
 
+**Where the context lives.** `connections/current.context.store` is `files`: read `../aureol-context/references/files-store.md` before going on, it says
+what is read and written instead. Absent, which is the usual case: this file as it stands.
+
 0. Read `connections/current`, `connections/in_place`, `asks`, `suggestions`, `people`, `entities`, `topics`,
    the last `runs` of this task. Probe mail, chat, meetings and documents with one real call each. Then take
    stock (rule 4): list every scheduled task with the session's task tool, with its schedule and its prompt,

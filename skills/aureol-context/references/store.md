@@ -1,7 +1,8 @@
 # The store
 
 One artifact per exec, "Super Context", published at install with `capabilities: {db: {}}`. Its database is the
-plugin's only state. Every routine reads it with `read_db` and writes it with `write_db` on the artifact's link
+plugin's only state, but for an exec whose context lives in files behind a connector
+(`connections/current.context`, `files-store.md`). Every routine reads it with `read_db` and writes it with `write_db` on the artifact's link
 (`{{CONTEXT_URL}}` in the task prompts). The page itself writes from the browser: the priorities editor (and
 Close on a priority that looks done, which writes what the editor writes for a line dropped as done), keep and drop
 on decisions, decline on a suggestion, and the topic summaries Claude makes on the page (`summaries/<slug of
@@ -42,6 +43,9 @@ Rules that hold for every document:
   },
   "pages": { "context": "https://claude.ai/...", "brief": "https://claude.ai/...", "inbox": "https://claude.ai/..." } }
 ```
+
+`context`, optional, says that the exec's context lives in files behind a connector and not in this database:
+`files-store.md` holds its shape and what changes. Every write to this document keeps it.
 
 `plugin`, `{ "installed": "0.8.0", "published": "0.8.0", "checked": "2026-09-29" }`, is written by the morning
 brief and by `exec-productivity-update` when the session can fetch the published manifest; `installed` is the

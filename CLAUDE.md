@@ -6,7 +6,9 @@ procedure, the plugin is how it reaches a session. Read `README.md` first, then 
 ## Non-negotiables
 
 - **Cowork mechanics only.** No hooks, no `~/.claude`, no local scheduled-task folders, no CronCreate, no local
-  files. State is the Super Context artifact's database; pages are artifacts; habits are cloud scheduled tasks.
+  files. State is the Super Context artifact's database; pages are artifacts; habits are cloud scheduled tasks. One
+  part of it may live elsewhere: the context itself, as files behind a connector, when `connections/current.context`
+  says so (`skills/aureol-context/references/files-store.md`).
 - **Roles, never vendors.** Skills speak of mail, calendar, chat, documents, meetings. Capabilities are read off
   `connections/current.roles.<role>.can`, proven by a real call. Never branch on Gmail, Outlook, Slack or Teams.
   The one exception is the main-inbox scope, which needs the exact query each mailbox understands (Gmail's
